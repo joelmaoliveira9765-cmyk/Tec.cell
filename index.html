@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TEC CELL</title>
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  text-align: center;
+}
+
+/* Header existente */
+header {
+  background: 
+    linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url("logo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 100px 20px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* necessário para o texto absoluto */
+}
+
+/* Animação de piscar */
+@keyframes piscar {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+/* Tornar h1 e p maiores, chamativos e piscando */
+.alerta-piscante {
+  animation: piscar 1s infinite;
+  font-weight: bold;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.7); /* sombra para destacar */
+}
+
+/* h1 maior e dourado */
+header .destaque {
+  font-size: 4em; /* tamanho grande */
+  margin: 0;
+  color: #FFD700; /* dourado vibrante */
+}
+
+/* p maior e laranja vibrante */
+header .subtitulo {
+  font-size: 1.8em; /* maior que antes */
+  margin-top: 10px;
+  color: #FF4500; /* laranja forte */
+}
+
+/* Texto animado no canto superior direito do header */
+.alerta-texto {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(255, 255, 0, 0.8);
+  color: black;
+  padding: 5px 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  font-family: Arial, sans-serif;
+  pointer-events: none; /* não interfere nos cliques */
+  animation: piscar 1s infinite;
+  z-index: 10; /* fica acima de tudo */
+}
+
+/* Produtos */
+.produtos {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 20px;
+}
+.produto {
+  background: white;
+  margin: 15px;
+  padding: 15px;
+  width: 250px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.produto img {
+  width: 100%;
+  border-radius: 10px;
+}
+.botao {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 10px 15px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.botao:hover {
+  background: #218838;
+}
+
+/* Botão WhatsApp */
+.btn-whatsapp {
+    background-color: #25D366;
+    color: white;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    font-family: Arial, sans-serif;
+}
+.btn-whatsapp:hover {
+    background-color: #1ebe5d;
+}
+
+/* ===== MENU ===== */
+
+.menu {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.menu ul {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  position: relative;
+}
+
+.menu a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+  padding-bottom: 5px;
+}
+
+/* Linha animada */
+.menu a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 3px;
+  background: #FFD700;
+  transition: width 0.4s ease;
+}
+
+.menu a:hover {
+  color: #FFD700;
+}
+
+.menu a:hover::after {
+  width: 100%;
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+  <!-- MENU -->
+  <nav class="menu">
+    <ul>
+      <li><a href="infocli.html">Orçamento</a></li>
+      <li><a href="fotos.html">Fotos</a></li>
+      <li><a href="contatos.html">Contato</a></li>
+      <li><a href="localização.html">Localização</a></li>
+    </ul>
+  </nav>
+
+  <h1 class="destaque alerta-piscante">⚠️ Assistência Técnica ⚠️</h1>
+  <p class="subtitulo alerta-piscante">Produtos de qualidade com ótimo preço!</p>
+
+  <div class="alerta-texto">
+    🔔 Promoção especial hoje!
+  </div>
+
+</header>
+
+<section class="produtos">
+
+<div class="produto">
+<img src="capinha.jpg" alt="CAPINHA">
+
+<h3>Capinha</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="cabo.jpg" alt="CABO">
+<h3>Cabo</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="carregador.jpg" alt="CARREGADOR">
+<h3>Carregador</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="fone.jpg" alt="FONE">
+<h3>Fone sem fio</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="mouse.jpg" alt="MOUSE">
+<h3>Mouse sem fio</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="suporte.jpg" alt="SUPORTE DE MOTO">
+<h3>Suporte</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="pelicula.jpg" alt="Pelicula">
+<h3>Pelicula</h3>
+<p>R$ 49,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+<div class="produto">
+<img src="game.jpg" alt="Produto 2">
+<h3>Game</h3>
+<p>R$ 79,90</p>
+<a href="https://wa.me/5511999999999" target="_blank" class="btn-whatsapp">
+    💬 COMPRAR
+</a>
+</div>
+
+</section>
+
+</body>
+</html>
